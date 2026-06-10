@@ -1,0 +1,14 @@
+
+.table-container {
+  margin: 20px;
+ 
+}
+
+
+.student-table th, 
+.student-table td {
+  border: 1px solid #050505; 
+  padding: 10px;             
+          
+}
+

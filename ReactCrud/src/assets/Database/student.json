@@ -1,0 +1,37 @@
+{
+  "students": [
+    {
+      "firstname": "Anshul",
+      "lastname": "Sahu",
+      "emailid": "anshul@gmail.com",
+      "mobileno": "125489568",
+      "birthdate": "2016-02-02",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "firstname": "Madhuri",
+      "lastname": "Avahad",
+      "emailid": "madhuri@gmail.com",
+      "mobileno": "1245639845",
+      "birthdate": "23/09/2003"
+    },
+    {
+      "id": "4",
+      "firstname": "Samiksha",
+      "lastname": "Shinde",
+      "emailid": "samiksha@gmail.com",
+      "mobileno": "4561237895",
+      "birthdate": "04/04/2003"
+    },
+    {
+      "id": "5",
+      "firstname": "Sakshi",
+      "lastname": "Jaiswal",
+      "emailid": "sakshi@gmail.com",
+      "mobileno": "456789156",
+      "birthdate": "22/8/2003"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
